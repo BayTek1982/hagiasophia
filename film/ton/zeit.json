@@ -1,5 +1,5 @@
 {
- "dauer": 258.261,
+ "dauer": 260.598,
  "kapitel": [
   {
    "id": "vorher",
@@ -102,16 +102,16 @@
    "von": 537,
    "bis": 537,
    "t0": 86.363,
-   "t1": 108.705,
+   "t1": 109.513,
    "text": [
     [
      88.763,
-     95.633,
-     "Nach nicht einmal sechs Jahren ist es geschafft. Am 27. Dezember 537 wird die Hagia Sophia geweiht."
+     96.441,
+     "Nach nicht einmal sechs Jahren ist es geschafft. Am 27. Dezember des Jahres 537 wird die Hagia Sophia geweiht."
     ],
     [
-     96.383,
-     103.255,
+     97.191,
+     104.063,
      "Innen fällt das Licht durch einen Kranz von Fenstern. Die Kuppel scheint zu schweben, als hinge sie an einer goldenen Kette vom Himmel."
     ]
    ]
@@ -122,17 +122,17 @@
    "zeit": "fruehling",
    "von": 538,
    "bis": 558,
-   "t0": 108.705,
-   "t1": 127.318,
+   "t0": 109.513,
+   "t1": 128.125,
    "text": [
     [
-     111.105,
-     116.777,
+     111.913,
+     117.585,
      "Doch die erste Kuppel ist flach und drückt die Pfeiler nach außen. Mehrere Erdbeben schwächen den Bau."
     ],
     [
-     117.527,
-     120.868,
+     118.335,
+     121.675,
      "Im Mai 558 stürzt ein Teil der Kuppel ein."
     ]
    ]
@@ -143,22 +143,22 @@
    "zeit": "sommer",
    "von": 558,
    "bis": 562,
-   "t0": 127.318,
-   "t1": 149.801,
+   "t0": 128.125,
+   "t1": 150.608,
    "text": [
     [
-     129.718,
-     136.196,
+     130.525,
+     137.003,
      "Isidor der Jüngere, der Neffe des alten Baumeisters, baut sie neu: steiler, höher und mit Rippen."
     ],
     [
-     136.946,
-     143.117,
+     137.753,
+     143.925,
      "Vierzig Fenster sitzen an ihrem Fuß. 562 ist sie fertig, und im Kern steht diese Kuppel bis heute."
     ],
     [
-     143.867,
-     146.851,
+     144.675,
+     147.658,
      "Vom Boden bis zum Scheitel sind es rund 55 Meter."
     ]
    ]
@@ -169,18 +169,18 @@
    "zeit": "herbst",
    "von": 989,
    "bis": 1354,
-   "t0": 149.801,
-   "t1": 168.913,
+   "t0": 150.608,
+   "t1": 170.268,
    "text": [
     [
-     152.201,
-     160.14,
+     153.008,
+     160.948,
      "Die Erde kommt nicht zur Ruhe. 989 bricht ein Teil im Westen ab. Der armenische Baumeister Trdat repariert ihn."
     ],
     [
-     160.89,
-     165.963,
-     "1346 fällt wieder ein Stück, diesmal im Osten. Auch das wird erneuert."
+     161.698,
+     167.318,
+     "Im Mai 1346 fällt wieder ein Stück, diesmal im Osten. Auch das wird erneuert."
     ]
    ]
   },
@@ -190,17 +190,17 @@
    "zeit": "fruehling",
    "von": 1453,
    "bis": 1512,
-   "t0": 168.913,
-   "t1": 184.782,
+   "t0": 170.268,
+   "t1": 186.137,
    "text": [
     [
-     171.313,
-     177.907,
+     172.668,
+     179.262,
      "Im Mai 1453 erobert Sultan Mehmed der Zweite die Stadt. Die Hagia Sophia wird zur Moschee."
     ],
     [
-     178.657,
-     181.832,
+     180.012,
+     183.187,
      "Unter ihm und seinen Nachfolgern kommen die ersten Minarette dazu."
     ]
    ]
@@ -211,18 +211,18 @@
    "zeit": "sommer",
    "von": 1570,
    "bis": 1616,
-   "t0": 184.782,
-   "t1": 206.091,
+   "t0": 186.137,
+   "t1": 207.571,
    "text": [
     [
-     187.182,
-     195.877,
+     188.537,
+     197.231,
      "Um 1573 sichert der große Baumeister Sinan den alten Bau mit Strebepfeilern. Im Westen entstehen zwei kräftige Minarette."
     ],
     [
-     196.627,
-     203.141,
-     "Wenig später wächst gegenüber die Sultan-Ahmed-Moschee empor. Auch sie bekommt eine große Kuppel mit Halbkuppeln."
+     197.981,
+     204.621,
+     "Gut 35 Jahre später wächst gegenüber die Sultan-Ahmed-Moschee empor. Auch sie bekommt eine große Kuppel mit Halbkuppeln."
     ]
    ]
   },
@@ -232,18 +232,18 @@
    "zeit": "herbst",
    "von": 1847,
    "bis": 1849,
-   "t0": 206.091,
-   "t1": 224.08,
+   "t0": 207.571,
+   "t1": 224.966,
    "text": [
     [
-     208.491,
-     216.299,
+     209.971,
+     217.779,
      "1847 holt Sultan Abdülmecid die Schweizer Brüder Fossati. Sie sichern die Kuppel mit Eisen und richten schiefe Säulen auf."
     ],
     [
-     217.049,
-     221.13,
-     "Seit dieser Zeit hängen im Innenraum acht riesige runde Schrifttafeln."
+     218.529,
+     222.016,
+     "Damals bekommt der Innenraum auch seine acht riesigen runden Schrifttafeln."
     ]
    ]
   },
@@ -253,22 +253,22 @@
    "zeit": "alle",
    "von": 2026,
    "bis": 2026,
-   "t0": 224.08,
-   "t1": 258.261,
+   "t0": 224.966,
+   "t1": 260.598,
    "text": [
     [
-     226.48,
-     235.326,
-     "Ab 1935 ist die Hagia Sophia ein Museum, seit 2020 wieder eine Moschee. Zurzeit wird sie umfassend restauriert und gegen Erdbeben gesichert."
+     227.366,
+     237.664,
+     "Von 1935 bis 2020 war die Hagia Sophia ein Museum. Seitdem ist sie wieder eine Moschee. Zurzeit wird sie umfassend restauriert und gegen Erdbeben gesichert."
     ],
     [
-     236.076,
-     239.923,
+     238.414,
+     242.261,
      "Winter, Frühling, Sommer und Herbst ziehen über den Bosporus."
     ],
     [
-     248.173,
-     250.311,
+     250.511,
+     252.648,
      "Und noch immer schwebt die Kuppel über der Stadt."
     ]
    ]
