@@ -23,7 +23,7 @@ export async function texturenLaden(melde = () => {}) {
   const hol = async (datei, srgb) => { const a = await fetch('texturen/' + datei); if (!a.ok) throw new Error('Oberfläche fehlt: ' + datei); const t = new THREE.Texture(await createImageBitmap(await a.blob(), { premultiplyAlpha: 'none', colorSpaceConversion: 'none' })); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 8; t.colorSpace = srgb ? THREE.SRGBColorSpace : THREE.NoColorSpace; t.needsUpdate = true; melde(++n, auf.length); return t; };
   for (const k of Object.keys(GROESSE)) { const jpg = k === 'gras' || k === 'kies'; auf.push(hol(k + (jpg ? '.jpg' : '-f.webp'), true).then(t => T[k + 'F'] = t), hol(k + (jpg ? '_n.jpg' : '-n.webp')).then(t => T[k + 'N'] = t)); }
   auf.push(hol('zweige-f.webp', true).then(t => T.zweigF = t), hol('zweige-n.webp').then(t => T.zweigN = t));
-  auf.push(hol('schnee-n.webp').then(t => T.schneeN = t)); await Promise.all(auf); RAUSCH = rauschbild();
+  auf.push(hol('zweig-abstand.png').then(t => T.zweigA = t), hol('schnee-n.webp').then(t => T.schneeN = t)); await Promise.all(auf); RAUSCH = rauschbild();
 }
 function rauschbild(n = 512) {   // weiches, kachelbares Rauschen in vier Kanälen
   const rz = zufallsreihe(12345), d = new Uint8Array(n * n * 4);
