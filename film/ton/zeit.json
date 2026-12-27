@@ -1,0 +1,277 @@
+{
+ "dauer": 258.261,
+ "kapitel": [
+  {
+   "id": "vorher",
+   "titel": "Die Vorgängerin",
+   "zeit": "sommer",
+   "von": 415,
+   "bis": 531,
+   "t0": 0.0,
+   "t1": 20.029,
+   "text": [
+    [
+     4.4,
+     11.826,
+     "Konstantinopel im Jahr 415. Eine große Kirche mit Holzdach wird geweiht. Sie ist schon die zweite an diesem Ort."
+    ],
+    [
+     12.576,
+     17.079,
+     "Die erste brannte im Jahr 404 nieder. Der zweiten wird es nicht besser gehen."
+    ]
+   ]
+  },
+  {
+   "id": "brand",
+   "titel": "Der Nika-Aufstand",
+   "zeit": "winter",
+   "von": 532,
+   "bis": 532,
+   "t0": 20.029,
+   "t1": 40.589,
+   "text": [
+    [
+     22.429,
+     30.573,
+     "Im Januar 532 erhebt sich die Stadt gegen Kaiser Justinian. Ganze Viertel brennen, und auch die Kirche geht in Flammen auf."
+    ],
+    [
+     31.323,
+     37.639,
+     "Justinian schlägt den Aufstand blutig nieder. Dann befiehlt er einen Neubau, wie ihn die Welt noch nicht gesehen hat."
+    ]
+   ]
+  },
+  {
+   "id": "pfeiler",
+   "titel": "Pfeiler und Mauern",
+   "zeit": "fruehling",
+   "von": 532,
+   "bis": 534,
+   "t0": 40.589,
+   "t1": 65.443,
+   "text": [
+    [
+     42.989,
+     49.283,
+     "Schon wenige Wochen später beginnt der Bau. Die Pläne stammen von Anthemios aus Tralleis und Isidor aus Milet."
+    ],
+    [
+     50.033,
+     55.201,
+     "Vier mächtige Pfeiler wachsen in die Höhe. Sie müssen später fast die ganze Last der Kuppel tragen."
+    ],
+    [
+     55.951,
+     62.493,
+     "Dazwischen entstehen Mauern aus Ziegeln und dicken Schichten Mörtel. Nach alten Berichten arbeiten hier zehntausend Menschen."
+    ]
+   ]
+  },
+  {
+   "id": "kuppel",
+   "titel": "Bögen und Kuppel",
+   "zeit": "sommer",
+   "von": 535,
+   "bis": 537,
+   "t0": 65.443,
+   "t1": 86.363,
+   "text": [
+    [
+     67.843,
+     75.256,
+     "Auf den Pfeilern ruhen vier riesige Bögen. Gebogene Dreiecke, die Pendentifs, führen vom Quadrat zum Kreis."
+    ],
+    [
+     76.006,
+     79.044,
+     "Zwei Halbkuppeln stützen den Bau im Osten und im Westen."
+    ],
+    [
+     79.794,
+     83.413,
+     "Ganz oben schließt sich die Hauptkuppel. Sie ist rund 31 Meter breit."
+    ]
+   ]
+  },
+  {
+   "id": "weihe",
+   "titel": "Die Weihe",
+   "zeit": "winter",
+   "von": 537,
+   "bis": 537,
+   "t0": 86.363,
+   "t1": 108.705,
+   "text": [
+    [
+     88.763,
+     95.633,
+     "Nach nicht einmal sechs Jahren ist es geschafft. Am 27. Dezember 537 wird die Hagia Sophia geweiht."
+    ],
+    [
+     96.383,
+     103.255,
+     "Innen fällt das Licht durch einen Kranz von Fenstern. Die Kuppel scheint zu schweben, als hinge sie an einer goldenen Kette vom Himmel."
+    ]
+   ]
+  },
+  {
+   "id": "einsturz",
+   "titel": "Der Einsturz",
+   "zeit": "fruehling",
+   "von": 538,
+   "bis": 558,
+   "t0": 108.705,
+   "t1": 127.318,
+   "text": [
+    [
+     111.105,
+     116.777,
+     "Doch die erste Kuppel ist flach und drückt die Pfeiler nach außen. Mehrere Erdbeben schwächen den Bau."
+    ],
+    [
+     117.527,
+     120.868,
+     "Im Mai 558 stürzt ein Teil der Kuppel ein."
+    ]
+   ]
+  },
+  {
+   "id": "neu",
+   "titel": "Die neue Kuppel",
+   "zeit": "sommer",
+   "von": 558,
+   "bis": 562,
+   "t0": 127.318,
+   "t1": 149.801,
+   "text": [
+    [
+     129.718,
+     136.196,
+     "Isidor der Jüngere, der Neffe des alten Baumeisters, baut sie neu: steiler, höher und mit Rippen."
+    ],
+    [
+     136.946,
+     143.117,
+     "Vierzig Fenster sitzen an ihrem Fuß. 562 ist sie fertig, und im Kern steht diese Kuppel bis heute."
+    ],
+    [
+     143.867,
+     146.851,
+     "Vom Boden bis zum Scheitel sind es rund 55 Meter."
+    ]
+   ]
+  },
+  {
+   "id": "beben",
+   "titel": "Neue Erdbeben",
+   "zeit": "herbst",
+   "von": 989,
+   "bis": 1354,
+   "t0": 149.801,
+   "t1": 168.913,
+   "text": [
+    [
+     152.201,
+     160.14,
+     "Die Erde kommt nicht zur Ruhe. 989 bricht ein Teil im Westen ab. Der armenische Baumeister Trdat repariert ihn."
+    ],
+    [
+     160.89,
+     165.963,
+     "1346 fällt wieder ein Stück, diesmal im Osten. Auch das wird erneuert."
+    ]
+   ]
+  },
+  {
+   "id": "moschee",
+   "titel": "Die Moschee",
+   "zeit": "fruehling",
+   "von": 1453,
+   "bis": 1512,
+   "t0": 168.913,
+   "t1": 184.782,
+   "text": [
+    [
+     171.313,
+     177.907,
+     "Im Mai 1453 erobert Sultan Mehmed der Zweite die Stadt. Die Hagia Sophia wird zur Moschee."
+    ],
+    [
+     178.657,
+     181.832,
+     "Unter ihm und seinen Nachfolgern kommen die ersten Minarette dazu."
+    ]
+   ]
+  },
+  {
+   "id": "sinan",
+   "titel": "Sinans Strebepfeiler",
+   "zeit": "sommer",
+   "von": 1570,
+   "bis": 1616,
+   "t0": 184.782,
+   "t1": 206.091,
+   "text": [
+    [
+     187.182,
+     195.877,
+     "Um 1573 sichert der große Baumeister Sinan den alten Bau mit Strebepfeilern. Im Westen entstehen zwei kräftige Minarette."
+    ],
+    [
+     196.627,
+     203.141,
+     "Wenig später wächst gegenüber die Sultan-Ahmed-Moschee empor. Auch sie bekommt eine große Kuppel mit Halbkuppeln."
+    ]
+   ]
+  },
+  {
+   "id": "fossati",
+   "titel": "Die Brüder Fossati",
+   "zeit": "herbst",
+   "von": 1847,
+   "bis": 1849,
+   "t0": 206.091,
+   "t1": 224.08,
+   "text": [
+    [
+     208.491,
+     216.299,
+     "1847 holt Sultan Abdülmecid die Schweizer Brüder Fossati. Sie sichern die Kuppel mit Eisen und richten schiefe Säulen auf."
+    ],
+    [
+     217.049,
+     221.13,
+     "Seit dieser Zeit hängen im Innenraum acht riesige runde Schrifttafeln."
+    ]
+   ]
+  },
+  {
+   "id": "heute",
+   "titel": "Durch alle Jahreszeiten",
+   "zeit": "alle",
+   "von": 2026,
+   "bis": 2026,
+   "t0": 224.08,
+   "t1": 258.261,
+   "text": [
+    [
+     226.48,
+     235.326,
+     "Ab 1935 ist die Hagia Sophia ein Museum, seit 2020 wieder eine Moschee. Zurzeit wird sie umfassend restauriert und gegen Erdbeben gesichert."
+    ],
+    [
+     236.076,
+     239.923,
+     "Winter, Frühling, Sommer und Herbst ziehen über den Bosporus."
+    ],
+    [
+     248.173,
+     250.311,
+     "Und noch immer schwebt die Kuppel über der Stadt."
+    ]
+   ]
+  }
+ ]
+}
