@@ -20,7 +20,9 @@ export const T = {}, GROESSE = { pflaster: 3.0, holz: 1.1, kalk: 2.0, gras: 4, k
 export let RAUSCH;
 export async function texturenLaden(melde = () => {}) {
   T.mittel = await (await fetch('texturen/mittel.json')).json(); let n = 0; const auf = [];
-  const hol = async (datei, srgb) => { const a = await fetch('texturen/' + datei); if (!a.ok) throw new Error('Oberfläche fehlt: ' + datei); const t = new THREE.Texture(await createImageBitmap(await a.blob(), { premultiplyAlpha: 'none', colorSpaceConversion: 'none' })); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 8; t.colorSpace = srgb ? THREE.SRGBColorSpace : THREE.NoColorSpace; t.needsUpdate = true; melde(++n, auf.length); return t; };
+  const hol = async (datei, srgb) => { const a = await fetch('texturen/' + datei); if (!a.ok) throw new Error('Oberfläche fehlt: ' + datei); const wie = { premultiplyAlpha: 'none', colorSpaceConversion: 'none' }; let bm = await createImageBitmap(await a.blob(), wie);
+    if (bm.width > 1024 && matchMedia('(pointer: coarse)').matches) { const k = await createImageBitmap(bm, { ...wie, resizeWidth: bm.width / 2, resizeHeight: bm.height / 2, resizeQuality: 'high' }); bm.close(); bm = k; }   // Handy: halbe Kantenlänge, sonst reicht der Grafikspeicher nicht
+    const t = new THREE.Texture(bm); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 8; t.colorSpace = srgb ? THREE.SRGBColorSpace : THREE.NoColorSpace; t.needsUpdate = true; melde(++n, auf.length); return t; };
   for (const k of Object.keys(GROESSE)) { const jpg = k === 'gras' || k === 'kies'; auf.push(hol(k + (jpg ? '.jpg' : '-f.webp'), true).then(t => T[k + 'F'] = t), hol(k + (jpg ? '_n.jpg' : '-n.webp')).then(t => T[k + 'N'] = t)); }
   auf.push(hol('zweige-f.webp', true).then(t => T.zweigF = t), hol('zweige-n.webp').then(t => T.zweigN = t));
   auf.push(hol('zweig-abstand.png').then(t => T.zweigA = t), hol('schnee-n.webp').then(t => T.schneeN = t)); await Promise.all(auf); RAUSCH = rauschbild();
