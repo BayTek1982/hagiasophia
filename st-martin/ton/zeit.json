@@ -1,0 +1,235 @@
+{
+ "dauer": 234.84,
+ "kapitel": [
+  {
+   "id": "stadt",
+   "titel": "Die Stadt des Herzogs",
+   "zeit": "sommer",
+   "von": 1204,
+   "bis": 1384,
+   "t0": 0.0,
+   "t1": 24.595,
+   "text": [
+    [
+     4.4,
+     12.342,
+     "1204 gründet Herzog Ludwig der Kelheimer die Stadt Landshut. Oben wächst die Burg, unten im Tal steht bald eine erste Martinskirche."
+    ],
+    [
+     13.092,
+     21.645,
+     "Nach einem großen Stadtbrand im Jahr 1342 liegen die Straßen viel höher. Die alte Kirche steht zu tief, eine neue soll her."
+    ]
+   ]
+  },
+  {
+   "id": "chor",
+   "titel": "Pfähle im nassen Grund",
+   "zeit": "fruehling",
+   "von": 1385,
+   "bis": 1405,
+   "t0": 24.595,
+   "t1": 52.844,
+   "text": [
+    [
+     26.995,
+     36.31,
+     "Um 1385 beginnt der Neubau. Der Boden nahe der Isar ist weich und nass. Darum treiben die Bauleute Tausende Holzpfähle in den Grund."
+    ],
+    [
+     37.06,
+     42.495,
+     "Die kurzen Pfähle aus Nadelholz machen den Boden fest. Im Grundwasser faulen sie nicht."
+    ],
+    [
+     43.245,
+     49.894,
+     "Als erster Meister gilt Hans Krumenauer. Unter ihm wächst im Osten der Chor, ganz aus Ziegeln und mit riesigen Fenstern."
+    ]
+   ]
+  },
+  {
+   "id": "halle",
+   "titel": "Die Hallenkirche",
+   "zeit": "sommer",
+   "von": 1406,
+   "bis": 1432,
+   "t0": 52.844,
+   "t1": 77.545,
+   "text": [
+    [
+     55.244,
+     62.648,
+     "1406 übernimmt Hans von Burghausen, einer der großen Baumeister der Gotik. Stück für Stück wächst die Kirche nach Westen."
+    ],
+    [
+     63.398,
+     67.525,
+     "Alle drei Schiffe werden gleich hoch. So etwas nennt man eine Hallenkirche."
+    ],
+    [
+     68.275,
+     74.595,
+     "Die Pfeiler sind 22 Meter hoch, aber nur etwa einen Meter dick. Das ist unglaublich kühn."
+    ]
+   ]
+  },
+  {
+   "id": "dach",
+   "titel": "Neffe und Sohn",
+   "zeit": "herbst",
+   "von": 1432,
+   "bis": 1475,
+   "t0": 77.545,
+   "t1": 100.412,
+   "text": [
+    [
+     79.945,
+     88.285,
+     "1432 stirbt Hans von Burghausen. Hans Stethaimer, wohl sein Neffe, führt das Werk fort und vollendet die Halle im Westen."
+    ],
+    [
+     89.035,
+     97.462,
+     "Nach ihm kommt Stefan, der Sohn des alten Meisters. Um 1475 ist das Gewölbe geschlossen, und ein steiles Dach schützt die Kirche."
+    ]
+   ]
+  },
+  {
+   "id": "turm",
+   "titel": "Der Turm beginnt",
+   "zeit": "winter",
+   "von": 1441,
+   "bis": 1474,
+   "t0": 100.412,
+   "t1": 117.311,
+   "text": [
+    [
+     102.812,
+     108.427,
+     "Kurz nach 1440 beginnt im Westen der Turm. Allein an ihm wird mehr als fünfzig Jahre gebaut."
+    ],
+    [
+     109.177,
+     114.361,
+     "Im Winter ruht die Arbeit meist, denn frischer Mörtel verträgt keinen Frost. Im Frühling geht es weiter."
+    ]
+   ]
+  },
+  {
+   "id": "hochzeit",
+   "titel": "Die Landshuter Hochzeit",
+   "zeit": "herbst",
+   "von": 1475,
+   "bis": 1475,
+   "t0": 117.311,
+   "t1": 138.957,
+   "text": [
+    [
+     119.711,
+     127.807,
+     "Im November 1475 heiratet Herzog Georg der Reiche die polnische Königstochter Hedwig. Tausende Gäste kommen in die Stadt."
+    ],
+    [
+     131.557,
+     136.007,
+     "Getraut wird das Paar in Sankt Martin. Der Turm daneben ist noch lange nicht fertig."
+    ]
+   ]
+  },
+  {
+   "id": "innen",
+   "titel": "Unter dem Netzgewölbe",
+   "zeit": "fruehling",
+   "von": 1495,
+   "bis": 1495,
+   "t0": 138.957,
+   "t1": 161.434,
+   "text": [
+    [
+     141.357,
+     147.351,
+     "Innen scheint das Gewölbe zu schweben. Der Raum ist fast 29 Meter hoch und beinahe ebenso breit."
+    ],
+    [
+     150.601,
+     158.484,
+     "Im Chorbogen hängt seit 1495 ein gewaltiges Kreuz, fast 8 Meter hoch. Es wird dem Ulmer Bildhauer Michel Erhart zugeschrieben."
+    ]
+   ]
+  },
+  {
+   "id": "spitze",
+   "titel": "130 Meter",
+   "zeit": "sommer",
+   "von": 1496,
+   "bis": 1500,
+   "t0": 161.434,
+   "t1": 178.903,
+   "text": [
+    [
+     163.834,
+     170.222,
+     "Um 1500 ist es geschafft. Nach mehr als hundert Jahren Bauzeit sitzt die Spitze auf dem Turm."
+    ],
+    [
+     170.972,
+     175.953,
+     "130 Meter! Kein Kirchturm aus Backstein ist höher, auf der ganzen Welt nicht."
+    ]
+   ]
+  },
+  {
+   "id": "zeiten",
+   "titel": "Durch die Jahrhunderte",
+   "zeit": "winter",
+   "von": 1598,
+   "bis": 2001,
+   "t0": 178.903,
+   "t1": 200.36,
+   "text": [
+    [
+     181.303,
+     189.737,
+     "1598 zieht das Stift Sankt Kastulus aus Moosburg nach Landshut. 1604 folgen Reliquien des Heiligen."
+    ],
+    [
+     190.487,
+     197.41,
+     "Kriege gehen über die Stadt, doch der Turm bleibt stehen. Seit 2001 trägt Sankt Martin den Ehrentitel Basilika."
+    ]
+   ]
+  },
+  {
+   "id": "heute",
+   "titel": "Landshut heute",
+   "zeit": "alle",
+   "von": 2026,
+   "bis": 2026,
+   "t0": 200.36,
+   "t1": 234.84,
+   "text": [
+    [
+     202.76,
+     206.752,
+     "Heute sieht man den Turm schon von weitem, von der Isar und von der Burg Trausnitz."
+    ],
+    [
+     207.502,
+     212.164,
+     "Und im Sommer 2027 zieht wieder der große Hochzeitszug durch die Altstadt."
+    ],
+    [
+     212.914,
+     216.681,
+     "Sommer, Herbst, Winter und Frühling gehen über das Isartal."
+    ],
+    [
+     224.931,
+     226.89,
+     "Und der Martinsturm wacht über seine Stadt."
+    ]
+   ]
+  }
+ ]
+}
